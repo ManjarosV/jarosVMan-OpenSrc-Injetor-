@@ -1,4 +1,4 @@
-# jarosVMan
+# jarosVMan Injetor Open Source
 
 Manual-map DLL (LoadLibrary/manual-map) para Windows x64, com launcher interativo estilizado.
 
